@@ -26,7 +26,8 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 PROGRAM:
 [text](index.html)
-
+[text](style.css)
+[text](style.css)
 
 
 
