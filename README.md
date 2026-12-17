@@ -1,10 +1,10 @@
-EX-07 JavaScript Drawing Application
+## EX-07 JavaScript Drawing Application
 
-AIM:
+# AIM:
 
 To design a web application to draw different Shapes using HTML5 Canvas and JavaScript.
 
-DESIGN STEPS:
+# DESIGN STEPS:
 
 Step 1:
 Create an HTML5 web page with a Canvas element for drawing the shapes.
@@ -24,7 +24,7 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Step 6:
 Validate the HTML and CSS code and execute the web application in Localhost.
 
-PROGRAM:
+# PROGRAM:
 [text](index.html)
 [text](style.css)
 [text](style.css)
@@ -33,7 +33,8 @@ PROGRAM:
 
 
 
-OUTPUT
-
-RESULT
+# OUTPUT
+![alt text](<fwad exp-7.png>)
+![alt text](<fwad exp-7 output.png>)
+# RESULT
 Thus the program for creating different shapes using HTML5 Canvas graphics is successfully executed.
